@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Main Menu</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: "Courier New", monospace;
+        background: #000;
+        color: #fff;
+        text-align: center;
+    }
+
+    h1 {
+        margin-top: 80px;
+        letter-spacing: 3px;
+        font-weight: 400;
+    }
+
+    .tabs {
+        margin-top: 60px;
+    }
+
+    .tabs button {
+        background: transparent;
+        border: 1px solid #fff;
+        color: #fff;
+        padding: 12px 30px;
+        margin: 10px;
+        cursor: pointer;
+        font-size: 14px;
+        letter-spacing: 2px;
+        transition: 0.3s;
+    }
+
+    .tabs button:hover {
+        background: #fff;
+        color: #000;
+    }
+
+    .content {
+        display: none;
+        margin-top: 50px;
+        padding: 20px;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+        border-top: 1px solid #333;
+    }
+
+    .content p {
+        color: #bbb;
+        line-height: 1.6;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>MAIN MENU</h1>
+
+<div class="tabs">
+    <button onclick="showTab('writing')">WRITING</button>
+    <button onclick="showTab('contact')">CONTACT</button>
+</div>
+
+<div id="writing" class="content">
+    <h2>WRITING</h2>
+    <p>Your stories, scripts, or ideas go here.</p>
+</div>
+
+<div id="contact" class="content">
+    <h2>CONTACT</h2>
+    <p>Email: your@email.com</p>
+</div>
+
+<script>
+function showTab(tabId) {
+    document.querySelectorAll('.content').forEach(el => el.style.display = 'none');
+    document.getElementById(tabId).style.display = 'block';
+}
+</script>
+
+</body>
+</html>
